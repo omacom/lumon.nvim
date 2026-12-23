@@ -70,6 +70,8 @@ function M.setup(colors, opts)
     ::continue::
   end
 
+  opts.on_highlights(ret, colors)
+
   return Util.resolve(ret)
 end
 
